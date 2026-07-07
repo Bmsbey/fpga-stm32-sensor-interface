@@ -1,0 +1,46 @@
+# Vivado generated files
+*.jou
+*.log
+*.wdb
+*.dcp
+*.rpt
+*.rpx
+*.pb
+*.vdi
+*.vds
+*.str
+*.bit
+*.ltx
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+
+# Keil / ARM generated files
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.map
+*.lst
+*.dep
+*.htm
+*.build_log.htm
+
+# Altium generated/history files
+History/
+Project Logs*/
+__Previews/
+*.PrjPcbStructure
+*.Dat
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
